@@ -1,0 +1,8 @@
+{
+    "properties": {
+        "albumColor": {
+            "type": "color",
+            "value": "#00ffff"
+        }
+    }
+}
